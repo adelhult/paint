@@ -8,6 +8,7 @@ class PaintCanvas extends HTMLElement {
     super();
     // Create a canvas
     this.canvas = document.createElement("canvas");
+    this.canvas.style.display = "block";
     const style = document.createElement("style");
     style.textContent = `
       :host {

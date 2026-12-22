@@ -66,7 +66,6 @@ fn view(model) {
       attribute.height(size),
       attribute.width(size),
       attribute.style("background", "#f5f5f5"),
-      attribute.style("line-height", "0"),
     ]),
     html.div([], [
       html.button([event.on_click(Incr)], [html.text("Add +")]),
